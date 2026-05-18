@@ -1,0 +1,11 @@
+# Binaries 
+*.exe
+*.dll
+*.out
+
+# All PPM files
+*.ppm
+
+# Editors folders
+.vscode/
+.idea/
